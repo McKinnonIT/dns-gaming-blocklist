@@ -4745,6 +4745,7 @@ chessclub.com
 chessclub.org
 chesscoach.co.uk
 chess.com
+chesscomfiles.com
 chesscompass.com
 chesscorner.com
 chesscorner.net
@@ -14594,6 +14595,7 @@ imageform.se
 image-labo.com
 imagendary.com
 images.aventuria.com
+images.chesscomfiles.com
 imagespaceinc.com
 imagimotion.it
 imaginaryfriendsgames.com
@@ -17449,6 +17451,7 @@ kreuzwortraetsel.net
 krew.io
 krikey.com
 krillbite.com
+krillion.io
 kriss-sport.com
 kritzelkratz.de
 krjdisplay.pl
@@ -22482,6 +22485,7 @@ party-games.fr
 partygames.guide
 partygamesplanet.com
 partygamespond.com
+party.krillion.io
 partylanes.co.uk
 party.lovetoknow.com
 partypoker.com
@@ -23427,6 +23431,7 @@ playcus.com
 playcybergames.com
 play.cz
 playdadnme.com
+playdaily.org
 playdapp.io
 playdarktide.com
 play.date
