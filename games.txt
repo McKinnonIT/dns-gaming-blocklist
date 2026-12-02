@@ -7682,6 +7682,7 @@ easychess.info
 easycompanygaming.com
 easydamus.com
 easygamerpro.com
+easy-games.io
 easy-jeux.com
 easymemory.my-free-games.com
 easy-minecraft.ru
@@ -8254,7 +8255,6 @@ espace-de-jeux.com
 espacejeux.com
 espalpsp.com
 espire1.com
-espn.com
 espnplayer.com
 espnvideogames.com
 esportgame.net
@@ -18158,7 +18158,6 @@ lkavalon.com
 lkff.nl
 lkhgame.com
 lldc.fr
-lm-api-communication.fantasy.espn.com
 loadcomplete.com
 loaded.vg
 loadfreegames.com
@@ -24623,7 +24622,6 @@ preloaded.com
 premier-md.com
 presagis.com
 preschoolplayandlearn.com
-presence.fantasy.espn.com
 preserve.games
 presiglande.com
 pressdisplay.com
@@ -28480,6 +28478,7 @@ steam-chat.com
 steamchina.com
 steamcloud-sydney.storage.googleapis.com
 steamclouduseast2.blob.core.windows.net
+steam.com
 steamcommunity.com
 steamcontent.com
 steamdb.info
