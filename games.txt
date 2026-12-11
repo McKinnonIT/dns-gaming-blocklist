@@ -1655,6 +1655,7 @@ apertoatutti.net
 apes.io
 apexwebgaming.com
 api.playgama.com
+api.stumbleguys.com
 api.wheel-of-games.com
 api.yontoo.com
 apkaward.com
@@ -28746,6 +28747,7 @@ studiowildcard.com
 studiozevere.com
 studnia.mud.pl
 stuffsradio.tripod.com
+stumbleguys.com
 stumblingcat.com
 stumpygames.com
 stungames.com
